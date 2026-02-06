@@ -1,5 +1,9 @@
 <template>
     <div>
+       <Head>
+        <Title>Product Details - NuxtTest || {{ product?.title }}</Title>
+        <Meta name="description" :content="product.description" />
+       </Head> 
         <ProductDetails :product="product"/>
     </div>
 </template>

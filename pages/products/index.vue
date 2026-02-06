@@ -17,7 +17,13 @@
    const { data: products } = await useFetch('https://fakestoreapi.com/products')
 
     useHead({
-        title: "Products - NuxtTest"
+        title: "Products - NuxtTest",
+        meta: [
+            {
+                name: 'description',
+                content: 'Browse our collection of products and find the perfect one for you.'
+            }
+        ]
     });
 
 </script>
